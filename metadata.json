@@ -1,0 +1,6 @@
+{
+  "name": "Yabancı Dizi",
+  "description": "En popüler yabancı dizileri keşfedin, takip edin ve izleme listeleri oluşturun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
